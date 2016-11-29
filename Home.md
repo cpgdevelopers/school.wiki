@@ -5,6 +5,7 @@ Sistema de gestión escolar
 ## Características principales 
 
 * Control escolar
+
 - Configuración de planes (carreras, materias)
 - Ciclos escolares (oferta académica, horarios)
 - Docentes
@@ -12,5 +13,7 @@ Sistema de gestión escolar
 - Exámenes  (Calendario, Solicitar examen)
 - Calificaciones
 - Constancias
+
 * Gestión de cobranza
+
 - Conciliación de pagos
